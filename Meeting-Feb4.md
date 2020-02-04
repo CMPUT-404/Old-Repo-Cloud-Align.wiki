@@ -10,12 +10,13 @@ fix cors, models on post and more
 ```
 General:
 New group member join!
+We discussed APIs on the swagger file.
 ```
 
 ## Planning:
 Frontend:
 ```
-not decided
+continue to develop all pages (timeline, userprofile, notifications)
 ```
 Backend:
 ```
