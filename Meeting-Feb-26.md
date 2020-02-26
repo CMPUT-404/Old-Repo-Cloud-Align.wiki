@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT-404/Cloud-Align/upload/frontend-dev-yiyang)
+![](https://github.com/CMPUT-404/Cloud-Align/blob/frontend-dev-yiyang/Screen%20Shot%202020-02-26%20at%201.48.52%20AM.png)
