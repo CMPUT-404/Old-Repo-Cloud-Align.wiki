@@ -1,1 +1,1 @@
-![meet](https://github.com/CMPUT-404/Cloud-Align/upload/frontend-dev-yiyang)
+![](https://github.com/CMPUT-404/Cloud-Align/upload/frontend-dev-yiyang)
