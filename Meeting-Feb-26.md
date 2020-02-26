@@ -1,1 +1,1 @@
-![meet](https://404web-dev.slack.com/files/USGUS7LQ6/FUJU1BEBG/screen_shot_2020-02-25_at_1.02.42_pm.png)
+![meet](https://github.com/CMPUT-404/Cloud-Align/upload/frontend-dev-yiyang)
